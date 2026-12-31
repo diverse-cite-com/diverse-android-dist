@@ -9,6 +9,18 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.3
+
+- `DiverseCite-0.6.3.apk` — 37,1 Mo
+- SHA-256 : `c0ffda2368a884593fdf7096089cd7ab450b83671d3f750f9f59b66882d8d311`
+
+Nouveautés :
+
+- La photo enregistrée s'affiche dans la fiche de profil (elle était remplacée par le texte
+  « Photo enregistrée ») et dans l'onglet Moi.
+- Texte redevenu lisible sur les écrans d'inscription et de profil sous l'apparence « Lust »
+  (langues, listes de cases) : le texte était noir sur fond bordeaux.
+
 ## Version 0.6.2
 
 - `DiverseCite-0.6.2.apk` — 37,1 Mo
