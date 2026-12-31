@@ -9,6 +9,16 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.7
+
+- `DiverseCite-0.6.7.apk` — 37,1 Mo
+- SHA-256 : `0a6501b6f15ce9c7e290cc63108f55a36a98b9ba7aca5c7d8dd5c3f2eb3bc33a`
+
+Nouveautés :
+
+- Sonnerie des appels entrants : le téléphone sonne et vibre (sonnerie du téléphone en boucle)
+  quand un appel arrive, même si le canal de notification « Appels entrants » a été coupé.
+
 ## Version 0.6.6
 
 - `DiverseCite-0.6.6.apk` — 37,1 Mo
