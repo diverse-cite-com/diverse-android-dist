@@ -9,6 +9,16 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.10
+
+- `DiverseCite-0.6.10.apk` — 37,1 Mo
+- SHA-256 : `18afc404f7aab0e86a2e83cbfc130fb4247a967d36aeeda71669bd9d79180eaf`
+
+Nouveautés :
+
+- La carte de l'onglet « À proximité » s'affiche : la clé Google Maps manquait dans les APK
+  publiés depuis la 0.6.6.
+
 ## Version 0.6.9
 
 - `DiverseCite-0.6.9.apk` — 37,1 Mo
