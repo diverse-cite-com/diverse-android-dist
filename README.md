@@ -9,12 +9,24 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.2
+
+- `DiverseCite-0.6.2.apk` — 37,1 Mo
+- SHA-256 : `8d7b1ab05da55ace8c8a16ab5860986b95399406d656650287e38357c42d4164`
+- Signé par la clé de publication Diverse-Cité (empreinte du certificat
+  `a8:64:2c:62:69:53:93:da:fd:e6:a8:50:df:c6:5e:ab:85:2a:94:53:7b:12:56:f8:b7:e6:f4:f9:00:56:2d:ba`).
+
+Nouveautés :
+
+- Photo de profil : une photo changée apparaît tout de suite dans la grille et dans la fiche,
+  sans redémarrer l'application.
+- Icône de l'application redessinée en vectoriel (trois anneaux d'or sur fond prune-magenta),
+  nette à toutes les tailles, avec variante monochrome pour les icônes thémées.
+
 ## Version 0.6.1
 
 - `DiverseCite-0.6.1.apk` — 37,1 Mo
 - SHA-256 : `f8642a4afedfb5b812abc856371f684c88f29f393e3b03b2596e2a401983f646`
-- Signé par la clé de publication Diverse-Cité (empreinte du certificat
-  `a8:64:2c:62:69:53:93:da:fd:e6:a8:50:df:c6:5e:ab:85:2a:94:53:7b:12:56:f8:b7:e6:f4:f9:00:56:2d:ba`).
 
 ## Notes
 
