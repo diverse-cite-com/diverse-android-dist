@@ -9,6 +9,16 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.9
+
+- `DiverseCite-0.6.9.apk` — 37,1 Mo
+- SHA-256 : `4cc59dafcf2abcd76c4b45c4c51c5202e3a1ea60416fd1a140093e0de7cd1dfa`
+
+Nouveautés :
+
+- Appel seulement quand l'autre est dans la conversation en ce moment : le bouton d'appel reste
+  grisé tant que l'autre n'est pas dans la conversation (un rappel l'explique).
+
 ## Version 0.6.8
 
 - `DiverseCite-0.6.8.apk` — 37,1 Mo
