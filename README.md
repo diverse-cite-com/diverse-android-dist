@@ -9,6 +9,16 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.14
+
+- `DiverseCite-0.6.14.apk` — 37,2 Mo
+- SHA-256 : `31a2eb549d8ea02ef01b58544437e2e76e21b0daa9567d3f21bbbbce1e848efc`
+
+Nouveautés :
+
+- La barre du bas est la même que sur l'application iPhone : **Fil, Messages, À proximité,
+  Relations, Moi**, et l'application s'ouvre sur le Fil.
+
 ## Version 0.6.13
 
 - `DiverseCite-0.6.13.apk` — 37,2 Mo
