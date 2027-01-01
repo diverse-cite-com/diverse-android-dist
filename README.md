@@ -9,6 +9,19 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.12
+
+- `DiverseCite-0.6.12.apk` — 37,2 Mo
+- SHA-256 : `c271351388608f6a0d6a2338f5ae3622c81166ca5e169d17b09ed2fd2c2d4005`
+
+Nouveautés :
+
+- Onglet « Fil » : les publications du club dans l'application (écrire avec une photo, j'aime,
+  commentaires, retirer sa publication). « Parrainer » passe dans l'onglet Moi.
+- Messagerie de groupe à deux niveaux : dans « Messages », les groupes du réseau puis leurs
+  conversations — le lobby (tous les membres du groupe) et l'admin (les administrateurs) — et une
+  nouvelle conversation pour un administrateur.
+
 ## Version 0.6.11
 
 - `DiverseCite-0.6.11.apk` — 37,1 Mo
