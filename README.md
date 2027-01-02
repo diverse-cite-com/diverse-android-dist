@@ -9,6 +9,39 @@ APK officiel de l'application Android du club Diverse-Cité.
 3. Si Android demande l'autorisation d'installer des applications inconnues, l'accorder pour le
    navigateur ou le gestionnaire de fichiers, puis revenir à l'installation.
 
+## Version 0.6.15
+
+- `DiverseCite-0.6.15.apk` — 37,5 Mo
+- SHA-256 : `3c36f6aa9af87761bb2582867de037e2a0d0a42ae92b8e1a91eb68df25cda7c7`
+
+Nouveautés :
+
+- **Onglet « Dispo »** (3e bouton de la barre : Fil, Messages, Dispo, Relations, Moi) : qui est
+  partant·e maintenant, bouton « Je suis partant·e » (message et durée), retrait ; l'accès
+  « À proximité » à la grille reste sur ce même écran.
+- **Verrou biométrique** à l'ouverture (en plus du code de l'écran de verrouillage), comme Face ID
+  sur iPhone ; sans biométrie ni écran de verrouillage, l'app le dit dans Moi.
+- **Membres d'un groupe** (administrateur, moi, inviter par pseudo), **recherche de personnes** et
+  **fiche membre** (invité·e par, vérifié·e, rencontres honorées, statut, rôle, expérience, ce que
+  je cherche, bio) avec Message, Bloquer, Signaler et Demander la photo.
+- **Notifications** dans le Fil (cloche avec pastille, tout marquer lu) et **mes catégories**
+  nommées dans Relations (ranger / retirer une personne).
+- **Discrétion** : qui peut me voir dans la grille (tous / vérifiés / mon cercle), invisible jusqu'à
+  (une soirée / une semaine / arrêter), photo voilée ; profil libertin sur l'écran de profil.
+- **Désirs et limites** : fiche personnelle dans Moi, partage d'un toucher dans une conversation.
+- **Fil par intention** (Soirée / Recherche / Partage / Question) et publication visible d'un de mes
+  groupes ; filtres du Fil par intention et par groupe.
+- **Messagerie** : retirer un message (appui long), quitter la conversation ou le groupe, fermer une
+  conversation pour un administrateur.
+- **Rencontres** : « Partant·e ce soir » sans lieu, historique, demande à rejoindre une rencontre
+  planifiée. **Lobby d'appel** avant d'entrer : qui attend, combien sont dans l'appel, caméra
+  fermée par défaut, bouton « Joindre ».
+- **Hors réseau** : la dernière liste du Fil et des conversations restent consultables
+  (« Hors ligne — dernière synchro il y a … ») ; les onglets gardent leur état.
+- Textes : « Reconnectez-vous », « Messages privés » ; captures d'écran bloquées dans l'application ;
+  libellés pour TalkBack sur les boutons-icônes ; « Mise à jour requise » si une version plus
+  récente est exigée.
+
 ## Version 0.6.14
 
 - `DiverseCite-0.6.14.apk` — 37,2 Mo
