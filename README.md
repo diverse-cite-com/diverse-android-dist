@@ -12,7 +12,7 @@ APK officiel de l'application Android du club Diverse-Cité.
 ## Version 0.6.15
 
 - `DiverseCite-0.6.15.apk` — 37,5 Mo
-- SHA-256 : `3c36f6aa9af87761bb2582867de037e2a0d0a42ae92b8e1a91eb68df25cda7c7`
+- SHA-256 : `879148a6468c234da360658355b84c072a549a94bfa29610e7b29bd422b23159`
 
 Nouveautés :
 
